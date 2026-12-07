@@ -1,0 +1,2 @@
+-keepattributes SourceFile,LineNumberTable
+-dontwarn com.google.android.gms.**
